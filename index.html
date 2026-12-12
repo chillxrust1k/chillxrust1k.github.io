@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Илья · портфолио</title>
+  <meta name="description" content="Илья, инженер-программист. Проекты: 3D-витрина, бронирование билетов в кино, игровой ИИ на Unity, растровая графика, звук в DirectX 9.">
+  <meta name="theme-color" content="#7fb2ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%23795436'/%3E%3Crect width='8' height='3' fill='%235fae3a'/%3E%3Crect x='1' y='3' width='1' height='1' fill='%235fae3a'/%3E%3Crect x='5' y='3' width='2' height='1' fill='%235fae3a'/%3E%3Crect x='3' y='5' width='1' height='1' fill='%23996b45'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Forum&family=IBM+Plex+Mono:wght@400;600&family=Old+Standard+TT:wght@400;700&family=Poiret+One&family=Press+Start+2P&family=Russo+One&family=Unbounded:wght@500;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="dots" aria-label="Разделы"></nav>
+
+<main class="deck">
+
+  <!-- 1. ОБО МНЕ: кубический мир -->
+  <section class="screen s-about" id="about" data-name="Обо мне">
+    <div class="sky">
+      <div class="sun"></div>
+      <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+    </div>
+    <div class="ground"></div>
+
+    <div class="about-wrap">
+      <div class="about-text">
+        <h1 class="block-title" aria-label="Илья">ИЛЬЯ</h1>
+        <p class="splash">Инженер-программист!</p>
+        <div class="tooltip-box">
+          <p>Учусь на 4 курсе по специальности «Инженер-программист».</p>
+          <p>Увлекаюсь играми, делаю сайты и создаю свои игры.</p>
+        </div>
+        <div class="stone-buttons">
+          <a class="stone" href="#shop">Начать игру</a>
+          <a class="stone" href="https://t.me/xrustq" target="_blank" rel="noopener">Telegram</a>
+          <a class="stone" href="mailto:parkustic@gmail.com">Почта</a>
+        </div>
+      </div>
+
+      <div class="voxel-stage" aria-hidden="true">
+        <div class="voxel">
+          <i class="f top"></i><i class="f bottom"></i>
+          <i class="f front"></i><i class="f back"></i>
+          <i class="f left"></i><i class="f right"></i>
+        </div>
+        <div class="voxel-shadow"></div>
+      </div>
+    </div>
+
+    <div class="hud">
+      <div class="xp"><span class="lvl">4</span><div class="xp-bar"><i></i></div><span class="xp-label">курс</span></div>
+      <ul class="hotbar" aria-label="Навыки">
+        <li title="Java">Java</li>
+        <li title="C++">C++</li>
+        <li title="C#">C#</li>
+        <li title="JavaScript">JS</li>
+        <li title="Unity">Unity</li>
+        <li title="HTML и CSS">HTML</li>
+        <li title="SQL">SQL</li>
+        <li title="Docker">Dock</li>
+        <li title="Git">Git</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2. 3D-ВИТРИНА: магазин предметов -->
+  <section class="screen s-shop" id="shop" data-name="3D-витрина">
+    <div class="rays" aria-hidden="true"></div>
+    <div class="shop-wrap">
+      <header class="shop-head">
+        <h2>Магазин предметов</h2>
+        <p class="shop-timer">Обновление через <b id="shopTimer">00:00:00</b></p>
+      </header>
+
+      <div class="shop-grid">
+        <article class="item legendary featured">
+          <span class="rarity">Легендарный</span>
+          <div class="item-art">
+            <div class="mv-slot" data-src="/3d-showcase/models/chair.glb" data-poster="img/shop-chair.webp">
+              <img src="img/shop-chair.webp" alt="3D-модель бархатного кресла" loading="lazy">
+            </div>
+            <span class="drag-hint">Крути мышкой</span>
+          </div>
+          <footer class="item-foot">
+            <h3>3D-витрина «ВОРС»</h3>
+            <p class="price"><i class="coin"></i>Бесплатно</p>
+          </footer>
+        </article>
+
+        <article class="item epic">
+          <span class="rarity">Эпический</span>
+          <div class="item-art"><img src="img/shop-sofa.webp" alt="Диван с размерами поверх 3D" loading="lazy"></div>
+          <footer class="item-foot">
+            <h3>Габариты в 3D</h3>
+            <p class="item-desc">Размеры считаются по модели и рисуются поверх неё</p>
+          </footer>
+        </article>
+
+        <article class="item rare">
+          <span class="rarity">Редкий</span>
+          <div class="item-art perks">
+            <span>Смена обивки на лету</span>
+            <span>AR у себя в комнате</span>
+            <span>Точки-подсказки на модели</span>
+            <span>Корзина и адаптив</span>
+          </div>
+          <footer class="item-foot">
+            <h3>Набор умений</h3>
+            <p class="item-desc">HTML · CSS · JS · model-viewer · glTF</p>
+          </footer>
+        </article>
+      </div>
+
+      <div class="shop-actions">
+        <a class="btn-yellow" href="https://chillxrust1k.github.io/3d-showcase/" target="_blank" rel="noopener">Открыть демо</a>
+        <a class="btn-ghost" href="https://github.com/chillxrust1k/3d-showcase" target="_blank" rel="noopener">Код на GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ABSOLUTECINEMA: хоррор -->
+  <section class="screen s-horror" id="cinema" data-name="Кинотеатр">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="horror-wrap">
+      <div class="horror-left">
+        <p class="case-no">Дело №4 · курсовой проект</p>
+        <h2>Absolute<br>Cinema</h2>
+        <div class="paper">
+          <p class="type" data-type>Клиент-серверное приложение на Java для бронирования билетов в кино. Зритель выбирает сеанс, места на схеме зала и покупает билеты. Администратор ведёт фильмы, расписание и пользователей.</p>
+          <ul class="type-list">
+            <li>JavaFX-клиент и многопоточный сервер на TCP-сокетах</li>
+            <li>Hibernate и MySQL, покупка мест одной транзакцией</li>
+            <li>Пароли в BCrypt, роли проверяет сервер</li>
+            <li>Запуск сервера и базы через Docker Compose</li>
+          </ul>
+        </div>
+        <div class="vitals" aria-hidden="true">
+          <svg viewBox="0 0 200 40" preserveAspectRatio="none"><path d="M0 22 H60 L68 22 L74 6 L82 36 L88 22 H120 L126 18 L130 22 H200"/></svg>
+          <span>Стабильно</span>
+        </div>
+        <a class="horror-link" href="https://github.com/chillxrust1k/AbsoluteCinema" target="_blank" rel="noopener">Открыть дело на GitHub</a>
+      </div>
+
+      <div class="inventory">
+        <p class="inv-title">Предметы</p>
+        <ul class="inv-grid">
+          <li><button data-full="img/cinema-seat-selection.webp" data-name="Схема зала"><img src="img/cinema-seat-selection.webp" alt="Выбор мест" loading="lazy"></button></li>
+          <li><button data-full="img/cinema-sessions.webp" data-name="Афиша сеансов"><img src="img/cinema-sessions.webp" alt="Афиша" loading="lazy"></button></li>
+          <li><button data-full="img/cinema-my-tickets.webp" data-name="Мои билеты"><img src="img/cinema-my-tickets.webp" alt="Мои билеты" loading="lazy"></button></li>
+          <li><button data-full="img/cinema-login.webp" data-name="Вход"><img src="img/cinema-login.webp" alt="Вход" loading="lazy"></button></li>
+          <li><button data-full="img/cinema-profile.webp" data-name="Профиль"><img src="img/cinema-profile.webp" alt="Профиль" loading="lazy"></button></li>
+          <li><button data-full="img/cinema-admin-movies.webp" data-name="Админ: фильмы"><img src="img/cinema-admin-movies.webp" alt="Фильмы" loading="lazy"></button></li>
+          <li><button data-full="img/cinema-admin-screenings.webp" data-name="Админ: расписание"><img src="img/cinema-admin-screenings.webp" alt="Расписание" loading="lazy"></button></li>
+          <li><button data-full="img/cinema-admin-users.webp" data-name="Админ: пользователи"><img src="img/cinema-admin-users.webp" alt="Пользователи" loading="lazy"></button></li>
+        </ul>
+        <p class="inv-name">Выбери предмет, чтобы осмотреть</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GAME AI: терминал корпорации -->
+  <section class="screen s-term" id="gameai" data-name="Игровой ИИ">
+    <div class="term-wrap">
+      <div class="crt">
+        <div class="crt-screen">
+          <div class="term" id="term">
+            <p class="t-head">КОРП-ТЕРМИНАЛ · сотрудник: ИЛЬЯ</p>
+            <p class="t-cmd">&gt; scan game-ai-playground</p>
+            <p>Обнаружено: песочница игрового ИИ на Unity 6.</p>
+            <p>Работает прямо в браузере (WebGL).</p>
+            <p class="t-cmd">&gt; list modules</p>
+            <p class="t-row"><span>1 Seek / Flee</span><span>погоня и бегство</span></p>
+            <p class="t-row"><span>2 Pursue / Evade</span><span>упреждение цели</span></p>
+            <p class="t-row"><span>3 Arrive + Avoid</span><span>торможение и обход</span></p>
+            <p class="t-row"><span>4 Wander</span><span>блуждание</span></p>
+            <p class="t-row"><span>5 Paths</span><span>движение по пути</span></p>
+            <p class="t-row"><span>6 Ballistics</span><span>расчёт траектории</span></p>
+            <p class="t-row"><span>7 A* search</span><span>поиск пути</span></p>
+            <p class="t-cmd">&gt; quota</p>
+            <p>План на квартал: 7/7 <span class="t-ok">[ВЫПОЛНЕНО]</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="term-side">
+        <div class="cam">
+          <div class="cam-top"><span class="rec">● REC</span><span>КАМ-01</span></div>
+          <video src="video/game-ai.mp4" poster="img/gameai-astar.webp" muted loop playsinline preload="none"></video>
+        </div>
+        <div class="term-actions">
+          <a href="https://chillxrust1k.github.io/game-ai-playground/" target="_blank" rel="noopener">&gt; запустить демо</a>
+          <a href="https://github.com/chillxrust1k/game-ai-playground" target="_blank" rel="noopener">&gt; исходники</a>
+        </div>
+        <p class="term-stack">C# · Unity 6 · URP · WebGL</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. РАСТР: уличный комикс -->
+  <section class="screen s-street" id="raster" data-name="Растр">
+    <div class="halftone" aria-hidden="true"></div>
+    <div class="stripe" aria-hidden="true"></div>
+    <div class="street-wrap">
+      <div class="street-info">
+        <p class="tag">CH-05 · лабы по графике</p>
+        <h2><span>Растр</span><span>с нуля</span></h2>
+        <p class="street-lead">Песочница, где видно, как отрезок, окружность и многоугольник превращаются в пиксели. Шаг за шагом, со всеми переменными.</p>
+        <ul class="stickers">
+          <li>ЦДА</li><li>Брезенхэм</li><li>Средняя точка</li><li>Scanline</li><li>Разбиение</li>
+        </ul>
+        <div class="street-actions">
+          <a class="btn-street" href="https://chillxrust1k.github.io/raster-playground/" target="_blank" rel="noopener">Открыть песочницу</a>
+          <a class="btn-street alt" href="https://github.com/chillxrust1k/raster-playground" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="panels">
+        <figure class="panel p1"><img src="img/raster-scanline.webp" alt="Построчная заливка" loading="lazy"><figcaption>Заливка</figcaption></figure>
+        <figure class="panel p2"><img src="img/raster-split.webp" alt="Разбиение многоугольника" loading="lazy"><figcaption>Разбиение</figcaption></figure>
+        <figure class="panel p3 tv">
+          <img src="img/raster-scenes.webp" alt="Сцены из лаб: пчела и подлодка" loading="lazy">
+          <canvas class="static" width="96" height="54" aria-hidden="true"></canvas>
+          <figcaption>Сцены</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. DIRECTX 9: тёмный рисованный мир -->
+  <section class="screen s-hollow" id="sound" data-name="Звук DX9">
+    <canvas class="motes" aria-hidden="true"></canvas>
+    <svg class="thorns" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 0 H1440 V40 C1380 60 1350 120 1320 70 C1300 40 1270 150 1230 90 C1200 50 1160 60 1120 110 C1090 150 1060 40 1010 60 C960 80 940 180 900 120 C870 80 820 50 780 90 C740 130 720 60 680 70 C640 80 610 200 570 130 C540 80 500 40 460 90 C420 140 400 60 360 60 C320 60 300 170 260 120 C230 80 190 40 150 80 C120 110 90 60 60 70 C30 80 10 50 0 60 Z"/>
+    </svg>
+    <div class="hollow-wrap">
+      <header class="hollow-head">
+        <p class="hollow-pre">Лабораторные · 7 семестр</p>
+        <h2>DirectX 9</h2>
+        <svg class="flourish" viewBox="0 0 300 24" aria-hidden="true"><path d="M0 12 H110 M190 12 H300 M120 12 C130 2 140 2 150 12 C160 22 170 22 180 12 M150 12 m-4 0 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0"/></svg>
+        <p class="hollow-sub">Одна сцена, два звуковых пути: DirectSound и XAudio2</p>
+      </header>
+
+      <div class="hollow-body">
+        <figure class="relic">
+          <video src="video/dx9.mp4" muted loop playsinline preload="none"></video>
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        </figure>
+        <div class="paths">
+          <div class="path-card">
+            <h3>DirectSound</h3>
+            <p>Старый путь. Нужен дескриптор окна, звук лежит во вторичном буфере.</p>
+          </div>
+          <div class="path-card">
+            <h3>XAudio2</h3>
+            <p>Новый путь. Граф голосов, без привязки к окну, эффекты добавляются легко.</p>
+          </div>
+          <p class="hollow-note">Матрицы вида и проекции посчитаны вручную, WAV разбирается по чанкам RIFF. Каждая клавиша звучит своим тоном.</p>
+          <div class="hollow-actions">
+            <button class="btn-soul" id="playTones" type="button">Послушать тоны</button>
+            <a class="btn-soul" href="https://github.com/chillxrust1k/directx9-sound-demo" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. КОНТАКТЫ: ар-деко -->
+  <section class="screen s-deco" id="contacts" data-name="Контакты">
+    <svg class="sunburst" viewBox="0 0 400 200" aria-hidden="true">
+      <g id="rays"></g>
+      <circle cx="200" cy="200" r="46"/>
+      <circle cx="200" cy="200" r="60" class="ring"/>
+    </svg>
+    <div class="deco-wrap">
+      <p class="deco-pre">Конец первой главы</p>
+      <h2>Контакты</h2>
+      <div class="deco-cards">
+        <a class="deco-card" href="https://t.me/xrustq" target="_blank" rel="noopener">
+          <span class="deco-k">Telegram</span><span class="deco-v">@xrustq</span>
+        </a>
+        <button class="deco-card" type="button" id="copyMail" data-mail="parkustic@gmail.com">
+          <span class="deco-k">Почта</span><span class="deco-v">parkustic@gmail.com</span><span class="deco-hint">нажми, чтобы скопировать</span>
+        </button>
+        <a class="deco-card" href="https://github.com/chillxrust1k" target="_blank" rel="noopener">
+          <span class="deco-k">GitHub</span><span class="deco-v">chillxrust1k</span>
+        </a>
+      </div>
+      <a class="deco-again" href="#about">Начать заново</a>
+      <p class="deco-foot">© 2026 Илья</p>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" hidden>
+  <figure>
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button type="button" class="lb-close" aria-label="Закрыть">Закрыть</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
